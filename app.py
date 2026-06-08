@@ -8,7 +8,7 @@ st.set_page_config(page_title="Prediksi Kelulusan Mahasiswa", layout="wide")
 
 # 2. LOAD MODEL
 # Menyesuaikan path karena app.py ada di root, model ada di folder models
-model_path = 'model/model_prediksi_kelulusan.pkl'
+model_path = 'model_prediksi_kelulusan.pkl'
 
 if os.path.exists(model_path):
     model = joblib.load(model_path)
